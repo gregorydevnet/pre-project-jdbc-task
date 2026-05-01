@@ -12,6 +12,7 @@ public class Main {
         userService.saveUser("Pavel", "Isaev", (byte) 35);
         userService.saveUser("Maxim", "Sidorov", (byte) 23);
         userService.getAllUsers();
+
 //        userService.cleanUsersTable();
 //        userService.dropUsersTable();
     }
